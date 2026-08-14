@@ -36,9 +36,9 @@ import base64
 import mimetypes
 
 # ==================== ENHANCED CONFIGURATION ====================
-BOT_TOKEN = "8467807885:AAF5t22hCTWgw2nP1vuBvrX_PuxEhAmS7d4"
-OWNER_ID = 6593129349
-OWNER_USERNAME = "@UnknownGuy9876"
+BOT_TOKEN = "8467807885:AAHKTEh1qllCJ6ZMo6zIcuw2gb1OqW7JNMo"
+OWNER_ID = "6593129349"
+OWNER_USERNAME = "LUCIFER"
 
 # Channel Settings
 CHANNEL1_LINK = ""
